@@ -257,7 +257,7 @@ function openFullscreen(src, alt) {
 const images = document.querySelectorAll('.cards img');
 for (let i = 0; i < images.length; i++) {
   images[i].addEventListener('click', () => {
-    openFullscreen(images[i].src.substring(0, images[i].src.length - 3) + '2400', images[i].alt);
+    openFullscreen(images[i].src, images[i].alt);
   });
 }
 
