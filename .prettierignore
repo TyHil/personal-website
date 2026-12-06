@@ -4,6 +4,10 @@ pnpm-lock.yaml
 .config
 .local
 .upm
+*.jpg
+*.jpeg
+*.png
+*.gif
 
 #submodules
 src/set-operations-for-spotify
